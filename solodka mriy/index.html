@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Солодка Мрія - Авторські десерти</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-inner">
+            <div class="logo">
+                <span class="logo-icon">🧁</span>
+                <div>
+                    <h1>Солодка Мрія</h1>
+                    <p>з 2015 року</p>
+                </div>
+            </div>
+            <nav class="nav">
+                <a href="#catalog">Каталог</a>
+                <a href="#about">Про нас</a>
+                <a href="#contact">Контакти</a>
+            </nav>
+            <div class="cart">
+                🛒 <span id="cart-count">0</span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero container">
+            <div class="hero-content">
+                <div class="award-badge">🏆 Найкраща кондитерська 2025</div>
+                <h2 class="hero-title">Авторські<br>десерти<br>для вас</h2>
+                
+                <div class="stats">
+                    <div class="stat-item">
+                        <strong>2500+</strong>
+                        <span>Задоволених клієнтів</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <strong>11</strong>
+                        <span>Років досвіду</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <!-- Плейсхолдер зображення вітрини -->
+                <img src="https://images.unsplash.com/photo-1551024506-0cb9842cb471?auto=format&fit=crop&w=800&q=80" alt="Вітрина з десертами">
+                <div class="floating-badge">
+                    <span class="heart">❤️</span>
+                    <div>
+                        <p>Виготовлено з любов'ю</p>
+                        <strong>100% натурально</strong>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features container">
+            <div class="feature">
+                <div class="feature-icon">🕒</div>
+                <h3>Щоденно свіжа випічка</h3>
+                <p>Готуємо кожен ранок, щоб ви отримали найсвіжіші десерти</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">🎂</div>
+                <h3>Індивідуальний підхід</h3>
+                <p>Створюємо десерти за вашими побажаннями та дизайном</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">🌿</div>
+                <h3>Натуральні інгредієнти</h3>
+                <p>Без штучних барвників та консервантів</p>
+            </div>
+        </section>
+
+        <!-- Catalog Section -->
+        <section id="catalog" class="catalog container">
+            <div class="section-header">
+                <span>Асортимент</span>
+                <h2>Наші десерти</h2>
+                <p>Кожен десерт створений вручну з найякісніших інгредієнтів</p>
+            </div>
+
+            <div class="products-grid">
+                <!-- Картка 1 -->
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=400&q=80" alt="Торти">
+                    <div class="product-info">
+                        <div class="product-title-row">
+                            <h3>Торти на замовлення</h3>
+                            <span class="price">від 450₴</span>
+                        </div>
+                        <p>Ексклюзивні торти для вашого свята</p>
+                        <button class="add-to-cart-btn">Додати до кошика <span>→</span></button>
+                    </div>
+                </div>
+                <!-- Картка 2 -->
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1483695028939-5bb13f8648b0?auto=format&fit=crop&w=400&q=80" alt="Тістечка">
+                    <div class="product-info">
+                        <div class="product-title-row">
+                            <h3>Тістечка</h3>
+                            <span class="price">від 45₴</span>
+                        </div>
+                        <p>Ніжні тістечка з різними смаками</p>
+                        <button class="add-to-cart-btn">Додати до кошика <span>→</span></button>
+                    </div>
+                </div>
+                <!-- Картка 3 -->
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1569864358642-9d1684040f43?auto=format&fit=crop&w=400&q=80" alt="Макаруни">
+                    <div class="product-info">
+                        <div class="product-title-row">
+                            <h3>Макаруни</h3>
+                            <span class="price">від 35₴</span>
+                        </div>
+                        <p>Французькі макаруни з яскравими начинками</p>
+                        <button class="add-to-cart-btn">Додати до кошика <span>→</span></button>
+                    </div>
+                </div>
+                <!-- Картка 4 -->
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1612201142855-7873bc1661b4?auto=format&fit=crop&w=400&q=80" alt="Еклери">
+                    <div class="product-info">
+                        <div class="product-title-row">
+                            <h3>Еклери</h3>
+                            <span class="price">від 55₴</span>
+                        </div>
+                        <p>Ніжні еклери з різними начинками</p>
+                        <button class="add-to-cart-btn">Додати до кошика <span>→</span></button>
+                    </div>
+                </div>
+                <!-- Картка 5 -->
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=400&q=80" alt="Випічка">
+                    <div class="product-info">
+                        <div class="product-title-row">
+                            <h3>Випічка</h3>
+                            <span class="price">від 25₴</span>
+                        </div>
+                        <p>Свіжа випічка щодня</p>
+                        <button class="add-to-cart-btn">Додати до кошика <span>→</span></button>
+                    </div>
+                </div>
+                <!-- Картка 6 -->
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1542826438-bd32f43d626f?auto=format&fit=crop&w=400&q=80" alt="Шоколадні десерти">
+                    <div class="product-info">
+                        <div class="product-title-row">
+                            <h3>Шоколадні десерти</h3>
+                            <span class="price">від 65₴</span>
+                        </div>
+                        <p>Вишукані десерти для справжніх гурманів</p>
+                        <button class="add-to-cart-btn">Додати до кошика <span>→</span></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about container">
+            <div class="about-images">
+                <img src="https://images.unsplash.com/photo-1587314168485-3236d6710814?auto=format&fit=crop&w=600&q=80" alt="Наші торти" class="main-img">
+            </div>
+            <div class="about-content">
+                <span class="section-subtitle">Наша історія</span>
+                <h2>Родинна справа з 2015 року</h2>
+                <p>"Солодка Мрія" почалася як маленька родинна кондитерська з великою мрією — створювати десерти, які приносять щастя.</p>
+                <p>Наші кондитери навчалися у провідних майстрів Європи та поєднують класичні французькі техніки з авторськими рецептами.</p>
+                <p>Ми віримо, що справжня якість народжується з уваги до деталей та любові до своєї справи. Кожен десерт — це результат багатогодинної праці та натхнення.</p>
+                
+                <div class="about-stats">
+                    <div>
+                        <strong>100%</strong>
+                        <span>Натуральні інгредієнти</span>
+                    </div>
+                    <div>
+                        <strong>24/7</strong>
+                        <span>Онлайн замовлення</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <div class="container contact-inner">
+                <div class="contact-info">
+                    <span class="section-subtitle" style="color: #999;">Контакти</span>
+                    <h2>Завітайте до нас</h2>
+                    <p>Ми завжди раді бачити вас у нашій кондитерській. Також приймаємо замовлення онлайн.</p>
+                    
+                    <div class="contact-methods">
+                        <div class="method">
+                            <div class="method-icon">📍</div>
+                            <div>
+                                <span class="label">Адреса</span>
+                                <strong>вул. Хрещатик, 25, Київ</strong>
+                            </div>
+                        </div>
+                        <div class="method">
+                            <div class="method-icon">📞</div>
+                            <div>
+                                <span class="label">Телефон</span>
+                                <strong>+380 44 123 4567<br>+380 66 789 0123</strong>
+                            </div>
+                        </div>
+                        <div class="method">
+                            <div class="method-icon">🕒</div>
+                            <div>
+                                <span class="label">Режим роботи</span>
+                                <strong>Понеділок - Неділя<br>08:00 - 21:00</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <h3>Залишити заявку</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label>Ім'я</label>
+                            <input type="text" placeholder="Ваше ім'я" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Телефон</label>
+                            <input type="tel" placeholder="+380" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Повідомлення</label>
+                            <textarea placeholder="Опишіть ваше замовлення" rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Відправити заявку</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <span class="logo-icon">🧁</span>
+                        <h2>Солодка Мрія</h2>
+                    </div>
+                    <p>Кондитерські шедеври, створені з любов'ю та професіоналізмом з 2015 року.</p>
+                </div>
+                <div class="footer-nav">
+                    <h4>Навігація</h4>
+                    <a href="#catalog">Каталог</a>
+                    <a href="#about">Про нас</a>
+                    <a href="#contact">Контакти</a>
+                    <a href="#">Доставка</a>
+                </div>
+                <div class="footer-social">
+                    <h4>Соціальні мережі</h4>
+                    <div class="social-icons">
+                        <a href="#">📷</a>
+                        <a href="#">📘</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Солодка Мрія. Всі права захищені.</p>
+                <div class="legal-links">
+                    <a href="#">Політика конфіденційності</a>
+                    <a href="#">Умови використання</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
